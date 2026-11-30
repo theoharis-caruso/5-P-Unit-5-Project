@@ -20,12 +20,72 @@ Select TWO Additional Features to Add
   <title>Unit 5 Project</title>
   <meta charset="utf-8">
   <style>
+        .flip-card {
+  background-color: transparent;
+  width: 300px;
+  height: 300px;
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.flip-card-front {
+  background-color: #bbb;
+  color: black;
+}
+.flip-card-back {
+  background-color: green;
+  color: white;
+  transform: rotateY(180deg);
+}
 
   </style>
 </head>
 <body>
+  <h1>You were invited to my Thanksgiving potluck but you could not make it. :( Now lets see everything you missed.</h1>
 
- 
+  <div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img src="https://www.gobadges.com/v/vspfiles/photos/CD1028-2.jpg" style="width:300px;height:300px;">
+    </div>
+    <div class="flip-card-back">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeJL6TcQct29uQHfOTIeiAihxv4vJN6lUH8h-M5OWkAoBSN2tRddOxrUiH&s=10" style="width:300px;height:300px;">
+    </div>
+  </div>
+</div>
+<h2>Joe brought the turkey</h2>
+  <div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img src="https://static.vecteezy.com/system/resources/previews/015/577/224/non_2x/face-with-glasses-and-mustache-large-size-of-yellow-emoji-smile-free-vector.jpg" style="width:300px;height:300px;">
+    </div>
+    <div class="flip-card-back">
+      <img src="https://www.forkknifeswoon.com/wp-content/uploads/2021/11/creamy-herbed-smashed-potatoes-fork-knife-swoon-01-1152x1536.jpg" style="width:300px;height:300px;">
+    </div>
+  </div>
+</div>
+<h2>Max brought the mashed potatoes</h2>
 
 </body>
 </html>
