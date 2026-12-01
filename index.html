@@ -1,12 +1,12 @@
 <!-- Unit 5 Project
 Requirements
-[  ] <div> and <span>
-[  ] border:, margin:, and padding: 
-[  ] Three Images
+[ yes ] <div> and <span>
+[ yes ] border:, margin:, and padding: 
+[ yes ] Three Images
 
 Select TWO Additional Features to Add  
-[ no ] Feature 1 - Flexbox
-[ no ] Feature 2 - Flip Card
+[ yes ] Feature 1 - Flexbox
+[ yes ] Feature 2 - Flip Card
 [ no ] Feature 3 - Animation
 [ no ] Feature 4 - Linear Gradient
 [ no ] Feature 5 - Use <details> and <summary>
@@ -20,7 +20,7 @@ Select TWO Additional Features to Add
   <title>Unit 5 Project</title>
   <meta charset="utf-8">
   <style>
-        .flip-card {
+  .flip-card {
   background-color: transparent;
   width: 300px;
   height: 300px;
@@ -58,12 +58,25 @@ Select TWO Additional Features to Add
   color: white;
   transform: rotateY(180deg);
 }
-
+.main {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+.padding {
+border: 5px solid brown;
+padding: 5px;
+margin: 20px;
+}
+.thanksgiving {
+  color: orange;
+}
   </style>
 </head>
 <body>
-  <h1>You were invited to my Thanksgiving potluck but you could not make it. :( Now lets see everything you missed.</h1>
-
+  <h1>You were invited to my <span class="thanksgiving">Thanksgiving Potluck</span> but you could not make it. <br> Now lets see everything you missed.</h1>
+<div class="main">
+<div class="padding">
   <div class="flip-card">
   <div class="flip-card-inner">
     <div class="flip-card-front">
@@ -74,7 +87,9 @@ Select TWO Additional Features to Add
     </div>
   </div>
 </div>
+</div>
 <h2>Joe brought the turkey</h2>
+<div class="padding">
   <div class="flip-card">
   <div class="flip-card-inner">
     <div class="flip-card-front">
@@ -85,7 +100,35 @@ Select TWO Additional Features to Add
     </div>
   </div>
 </div>
+</div>
 <h2>Max brought the mashed potatoes</h2>
+<div class="padding">
+<div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img src="https://images.emojiterra.com/google/noto-emoji/unicode-17.0/color/svg/1f978.svg" style="width:300px;height:300px;">
+    </div>
+    <div class="flip-card-back">
+      <img src="https://www.thegraciouspantry.com/wp-content/uploads/2009/11/roasted-brussels-sprouts-recipe-.jpg" style="width:300px;height:300px;">
+    </div>
+  </div>
+</div>
+</div>
+<h2>John brought the Brussel Sprouts</h2>
+<div class="padding">
+<div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img src="https://cdn3.emoji.gg/emojis/moustache.png" style="width:300px;height:300px;">
+    </div>
+    <div class="flip-card-back">
+      <img src="https://www.aheadofthyme.com/wp-content/uploads/2019/10/classic-homemade-pumpkin-pie-from-scratch-1024x1536.jpg" style="width:300px;height:300px;">
+    </div>
+  </div>
+</div>
+</div>
+<h2>Anita brought the Pumpkin Pie</h2>
+</div>
 
 </body>
 </html>
